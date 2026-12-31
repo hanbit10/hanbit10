@@ -1,12 +1,12 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/457c9f8e-53fc-4dae-8a5c-6245ff12c854" alt="Software Engineering — Systems, Automation, Product Development" width="100%"/>
+</p>
+
 <h1 align="center">Hi, I'm <a href="https://hanbit-chang.onrender.com/">Hanbit Chang</a> 👋</h1>
 
 <p align="center">
   <strong>Software Engineer · B.Sc. Computer Science — RWTH Aachen University</strong><br/>
   Cologne, Germany
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Frontend+Engineering;API+%26+System+Integration;Business+Process+Automation;Building+maintainable+applications" alt="Frontend engineering, API and system integration, business process automation"/>
 </p>
 
 <p align="center">

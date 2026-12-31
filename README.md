@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/98c24909-6a5b-445d-8847-b0a5020046fa" alt="Less complexity. More impact. — Hanbit Chang, Software Engineering" width="100%"/>
+  <img src="https://github.com/user-attachments/assets/81c94f84-3a73-4b41-a19b-910a190c110a" alt="Less complexity. More impact. — Hanbit Chang, Software Engineering" width="100%"/>
 </p>
 
 <h1 align="center">Hi, I'm <a href="https://hanbit-chang.onrender.com/">Hanbit Chang</a> 👋</h1>

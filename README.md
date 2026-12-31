@@ -1,40 +1,37 @@
+# Hanbit Chang
 
+**Software Engineer | Frontend Engineering · System Integration · Automation**
 
-<h1 align="center">
-  Hi 👋, I'm <a href="https://hanbit-chang.onrender.com/">Hanbit Chang</a>
-</h1>
+B.Sc. Computer Science — RWTH Aachen University  
+Cologne, Germany
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Software+Engineer;Frontend+%26+Backend+Developer;Building+modern+web+apps" />
-</p>
+I build maintainable web applications and integrate business systems, combining frontend engineering with APIs, backend development and process automation.
 
-## 💻 Professional Profile
+## Professional experience
 
-- 🎓 **B.Sc. Informatik** at **RWTH Aachen University**
-- 🚀 **Specialization:** Frontend Engineering with **Angular**, **TypeScript**, and **Reactive Programming (RxJS)**
-- 📂 **Current Focus:** Building SaaS and fullstack web applications
+**Software Development & E-Commerce | DAWAYO (Popeye GmbH)**
 
----
+- Development and maintenance of Odoo ERP modules in Python, focusing on inventory, pricing and process automation.
+- Odoo–Shopify integration through REST and GraphQL APIs.
+- Technical improvements to Shopify storefronts using Liquid, JavaScript, HTML and CSS.
+- Android application development and debugging.
 
-## 🛠️ Languages and Tools
+## Technical expertise
 
-<p>
-  <img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,sass,bootstrap,tailwind,nodejs,express,firebase,mongodb,python,java,c,php,git,github,vscode,rxjs" />
-</p>
+| Area | Technologies |
+| --- | --- |
+| Frontend | Angular, React, TypeScript, JavaScript, RxJS, HTML, SCSS |
+| Backend & integration | Python, Node.js, Express, REST, GraphQL |
+| Business systems | Odoo, Shopify, Liquid |
+| Data & tools | Firebase, MongoDB, Git, GitHub, Postman |
+| Engineering | Modular architecture, reactive programming, debugging, process automation |
 
-## 📫 Reach me
+## Academic background
 
-<p>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=chanbit10@gmail.com" >
-  <img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-  <a href="https://www.linkedin.com/in/hanbit-chang" ">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="https://discord.com/users/hanbitchang1" ">
-    <img src="https://skillicons.dev/icons?i=discord" />
-  </a>
-  <a href="https://instagram.com/jang.beat" >
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
-</p>
+**B.Sc. Computer Science — RWTH Aachen University**  
+
+Bachelor's thesis: Automated Verification of While-Programs — Empirically Comparing Dafny and Caesar.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/hanbit-chang) · [Portfolio](https://hanbit-chang.onrender.com/) · [Email](mailto:chanbit10@gmail.com)
